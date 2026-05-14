@@ -1,0 +1,4 @@
+# This intentionally fails because required safety headers are missing.
+LOAD C01-A1
+STEP C01-H8
+END

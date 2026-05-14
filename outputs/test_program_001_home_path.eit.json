@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "version": "V100_TEST_OPERATIONAL",
+  "architect": "Mr. Toni Mladenovski",
+  "runtime_status": "EXPERIMENTAL_OPERATIONAL_TEST_RUNTIME",
+  "active_address": "C01-H8",
+  "log": [
+    {
+      "line": 6,
+      "event": "PRINT",
+      "message": "START_HOME_PATH"
+    },
+    {
+      "line": 7,
+      "event": "ACTIVATE",
+      "address": "C01-A1",
+      "index": 1,
+      "role": "CLUSTER_START",
+      "runtime_action": "ACTIVATE_C01_A1"
+    },
+    {
+      "line": 8,
+      "event": "ASSERT_PASS",
+      "address": "C01-A1",
+      "field": "role",
+      "expected": "CLUSTER_START"
+    },
+    {
+      "line": 9,
+      "event": "ACTIVATE",
+      "address": "C01-B2",
+      "index": 10,
+      "role": "RUNTIME_CELL",
+      "runtime_action": "ACTIVATE_C01_B2"
+    },
+    {
+      "line": 10,
+      "event": "ACTIVATE",
+      "address": "C01-C3",
+      "index": 19,
+      "role": "RUNTIME_CELL",
+      "runtime_action": "ACTIVATE_C01_C3"
+    },
+    {
+      "line": 11,
+      "event": "ACTIVATE",
+      "address": "C01-D4",
+      "index": 28,
+      "role": "RUNTIME_CELL",
+      "runtime_action": "ACTIVATE_C01_D4"
+    },
+    {
+      "line": 12,
+      "event": "ACTIVATE",
+      "address": "C01-E5",
+      "index": 37,
+      "role": "RUNTIME_CELL",
+      "runtime_action": "ACTIVATE_C01_E5"
+    },
+    {
+      "line": 13,
+      "event": "ACTIVATE",
+      "address": "C01-F6",
+      "index": 46,
+      "role": "RUNTIME_CELL",
+      "runtime_action": "ACTIVATE_C01_F6"
+    },
+    {
+      "line": 14,
+      "event": "ACTIVATE",
+      "address": "C01-G7",
+      "index": 55,
+      "role": "RUNTIME_CELL",
+      "runtime_action": "ACTIVATE_C01_G7"
+    },
+    {
+      "line": 15,
+      "event": "ACTIVATE",
+      "address": "C01-H8",
+      "index": 64,
+      "role": "CLUSTER_OMEGA_SEAL",
+      "runtime_action": "ACTIVATE_C01_H8"
+    },
+    {
+      "line": 16,
+      "event": "ASSERT_PASS",
+      "address": "C01-H8",
+      "field": "role",
+      "expected": "CLUSTER_OMEGA_SEAL"
+    },
+    {
+      "line": 17,
+      "event": "SEAL",
+      "seal": "TEST_PROGRAM_001_HOME_PATH_PASS"
+    },
+    {
+      "line": 18,
+      "event": "END",
+      "status": "PASS"
+    }
+  ]
+}

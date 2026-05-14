@@ -1,0 +1,9 @@
+[project]
+name = "eit-unified-software-v100-operational-test"
+version = "100.0.0"
+description = "EIT V100 operational symbolic software test runtime"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

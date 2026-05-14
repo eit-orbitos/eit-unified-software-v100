@@ -1,0 +1,10 @@
+{
+  "status": "FAIL_CLOSED",
+  "version": "V100_TEST_OPERATIONAL",
+  "errors": [
+    "Missing required header: REALITY_BOUNDARY: SYMBOLIC_SOFTWARE_DOCUMENTATION_ONLY",
+    "Missing required header: NO_OVERCLAIM: ACTIVE",
+    "Missing required header: FINAL_REDBOOK_LOCK: NOT_AUTHORIZED"
+  ],
+  "log": []
+}
